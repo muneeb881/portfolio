@@ -2,8 +2,11 @@
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Muneeb Ahmad - Frontend Developer Portfolio">
 
     <title>Muneeb Ahmad | Frontend Developer</title>
 
@@ -12,130 +15,156 @@
 
     <!-- Font Awesome -->
     <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-    <!-- Google Font -->
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
 </head>
 
 <body>
 
-    <!-- ================= HEADER ================= -->
 
-    <header>
+<!-- SCROLL PROGRESS -->
 
-        <div class="container">
+<div id="scrollProgress"></div>
 
-            <nav>
 
-                <h2 class="logo">
-                    Portfolio<span>.</span>
-                </h2>
+<!-- HEADER -->
 
-                <ul class="nav-links">
+<header>
 
-                    <li><a href="#home">Home</a></li>
+    <div class="container">
 
-                    <li><a href="#about">About</a></li>
+        <nav>
 
-                    <li><a href="#skills">Skills</a></li>
+            <h2 class="logo">
+                Muneeb<span>.</span>
+            </h2>
 
-                    <li><a href="#services">Services</a></li>
+            <ul class="nav-links">
 
-                    <li><a href="#projects">Projects</a></li>
+                <li><a href="#home">Home</a></li>
 
-                    <li><a href="#contact">Contact</a></li>
+                <li><a href="#about">About</a></li>
 
-                </ul>
+                <li><a href="#education">Education</a></li>
+
+                <li><a href="#skills">Skills</a></li>
+
+                <li><a href="#services">Services</a></li>
+
+                <li><a href="#projects">Projects</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+            <div class="nav-buttons">
+
+                <button id="themeToggle" aria-label="Toggle theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
 
                 <div class="menu-btn">
-
                     <i class="fa-solid fa-bars"></i>
-
-                </div>
-
-            </nav>
-
-        </div>
-
-    </header>
-
-
-
-    <!-- ================= HERO ================= -->
-
-    <section class="hero" id="home">
-
-        <div class="container hero-container">
-
-            <div class="hero-text">
-
-                <h3>Hello, I'm</h3>
-
-                <h1>Muneeb Ahmad</h1>
-
-               <h2>
-    <span id="typing"></span>
-</h2>
-
-                <p>
-
-                    I build responsive, modern and beautiful websites
-                    using HTML, CSS and JavaScript.
-
-                </p>
-
-                <div class="hero-btns">
-
-                    <a href="#projects" class="btn">
-                        View Projects
-                    </a>
-
-                    <a href="#contact" class="btn btn-outline">
-                        Contact Me
-                    </a>
-
-                </div>
-
-                <div class="social-icons">
-
-                    <a href="https://github.com/muneeb881" target="_blank"><i class="fab fa-github"></i></a>
-
-                    <a href="https://www.linkedin.com/in/muneeb-ahmad-3404703b7?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank"><i class="fab fa-linkedin"></i></a>
-
-                    <a href="https://www.facebook.com/mianmuneeb283" target="_blank"><i class="fab fa-facebook"></i></a>
-
-                    <a href="https://www.instagram.com/mianmuneeb283?igsh=eW9veDczMmF6NXJm" target="_blank"><i class="fab fa-instagram"></i></a>
-
                 </div>
 
             </div>
 
-            <div class="hero-image">
+        </nav>
 
-   <img src="https://muneebahmadportfolio.netlify.app/image/bgg.png"
-         alt="hero">
+    </div>
 
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="container hero-container">
+
+        <div class="hero-text">
+
+            <h3>Hello, I'm</h3>
+
+            <h1>Muneeb Ahmad</h1>
+
+            <h2>
+                <span id="typing"></span>
+            </h2>
+
+            <p>
+                I build responsive, modern and beautiful websites
+                using HTML, CSS and JavaScript.
+                I love creating amazing digital experiences.
+            </p>
+
+            <div class="hero-btns">
+
+                <a href="#projects" class="btn">
+                    View Projects
+                </a>
+
+                <a href="#contact" class="btn btn-outline">
+                    Contact Me
+                </a>
+
+            </div>
+
+            <div class="social-icons">
+
+                <a href="https://github.com/muneeb881" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/muneeb-ahmad-3404703b7" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+
+                <a href="https://www.facebook.com/mianmuneeb283" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-facebook"></i>
+                </a>
+
+                <a href="https://www.instagram.com/mianmuneeb283" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-instagram"></i>
+                </a>
 
             </div>
 
         </div>
 
-    </section>
-    <!--======================
-        ABOUT
-=======================-->
+
+        <div class="hero-image">
+
+            <img
+            src="https://muneebahmadportfolio.netlify.app/image/bgg.png"
+            alt="Muneeb Ahmad">
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ABOUT SECTION -->
 
 <section class="about" id="about">
 
     <div class="container about-container">
 
         <div class="about-img">
- <img src="https://muneebahmadportfolio.netlify.app/image/bgg.png"
-         alt="Muneeb Ahmad">
+
+            <img
+            src="https://muneebahmadportfolio.netlify.app/image/bgg.png"
+            alt="Muneeb Ahmad">
+
         </div>
+
 
         <div class="about-content">
 
@@ -150,51 +179,41 @@
 
                 I'm a Frontend Developer from Pakistan who enjoys creating
                 modern, responsive and user-friendly websites.
+
                 I love transforming ideas into beautiful digital experiences
                 using HTML, CSS and JavaScript.
 
             </p>
 
+
             <div class="about-info">
 
                 <div>
-
                     <h4>Name</h4>
-
                     <span>Muneeb Ahmad</span>
-
                 </div>
 
                 <div>
-
                     <h4>Email</h4>
-
                     <span>mianmuneb000@gmail.com</span>
-
                 </div>
 
                 <div>
-
                     <h4>Location</h4>
-
                     <span>Pakistan</span>
-
                 </div>
 
                 <div>
-
                     <h4>Freelance</h4>
-
                     <span>Available</span>
-
                 </div>
 
             </div>
 
-            <a href="#" class="btn">
 
+            <a href="Muneeb-CV.pdf" download class="btn">
                 Download CV
-
+                <i class="fa-solid fa-download"></i>
             </a>
 
         </div>
@@ -203,18 +222,77 @@
 
 </section>
 
-<!--======================
-        STATS
-=======================-->
+
+
+<!-- STATISTICS -->
+
+<section class="statistics">
+
+    <div class="container stats-container">
+
+        <div class="stat-card">
+
+            <i class="fa-solid fa-code"></i>
+
+            <h2 class="counter" data-target="10">0</h2>
+
+            <p>Projects Completed</p>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <i class="fa-solid fa-laptop-code"></i>
+
+            <h2 class="counter" data-target="3">0</h2>
+
+            <p>Technologies</p>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <i class="fa-solid fa-clock"></i>
+
+            <h2 class="counter" data-target="500">0</h2>
+
+            <p>Hours Learning</p>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <i class="fa-solid fa-mug-hot"></i>
+
+            <h2 class="counter" data-target="100">0</h2>
+
+            <p>Dedication</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- EDUCATION -->
 
 <section class="education" id="education">
 
     <div class="container">
 
         <div class="section-title">
+
             <h5>MY JOURNEY</h5>
+
             <h2>Education & Courses</h2>
+
         </div>
+
 
         <div class="timeline">
 
@@ -240,6 +318,7 @@
 
             </div>
 
+
             <div class="timeline-item">
 
                 <div class="icon">
@@ -254,8 +333,7 @@
 
                     <p>
                         HTML, CSS, JavaScript,
-                        Responsive Design
-                     and Portfolio Development.
+                        Responsive Design and Portfolio Development.
                     </p>
 
                 </div>
@@ -268,9 +346,9 @@
 
 </section>
 
-<!--======================
-        SKILLS
-=======================-->
+
+
+<!-- SKILLS SECTION -->
 
 <section class="skills" id="skills">
 
@@ -284,104 +362,110 @@
 
         </div>
 
+
         <div class="skills-container">
 
+
             <div class="skill">
 
                 <div class="skill-title">
-
-                    <span>HTML</span>
-
+                    <span>HTML5</span>
                     <span>95%</span>
-
                 </div>
 
                 <div class="progress">
-
                     <div class="progress-bar html"></div>
-
                 </div>
 
             </div>
+
 
             <div class="skill">
 
                 <div class="skill-title">
-
-                    <span>CSS</span>
-
+                    <span>CSS3</span>
                     <span>75%</span>
-
                 </div>
 
                 <div class="progress">
-
                     <div class="progress-bar css"></div>
-
                 </div>
 
             </div>
 
-           <div class="skill">
 
-    <div class="skill-title">
-        <span>JavaScript</span>
-        <span>50%</span>
+            <div class="skill">
+
+                <div class="skill-title">
+                    <span>JavaScript</span>
+                    <span>50%</span>
+                </div>
+
+                <div class="progress">
+                    <div class="progress-bar js"></div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- SKILL CARDS -->
+
+        <div class="skill-boxes">
+
+
+            <div class="skill-card">
+
+                <i class="fa-brands fa-html5"></i>
+
+                <h3>HTML5</h3>
+
+                <p>
+                    Strong knowledge of semantic HTML,
+                    forms, tables and responsive page structure.
+                </p>
+
+            </div>
+
+
+            <div class="skill-card">
+
+                <i class="fa-brands fa-css3-alt"></i>
+
+                <h3>CSS3</h3>
+
+                <p>
+                    Flexbox, Grid, Animations,
+                    Transitions and Responsive Design.
+                </p>
+
+            </div>
+
+
+            <div class="skill-card">
+
+                <i class="fa-brands fa-js"></i>
+
+                <h3>JavaScript</h3>
+
+                <p>
+                    DOM Manipulation,
+                    Events, Validation and Interactive UI.
+                </p>
+
+            </div>
+
+
+        </div>
+
     </div>
 
-    <div class="progress">
-        <div class="progress-bar js"></div>
-    </div>
+</section>
 
-</div>
 
-</div> <!-- skills-container -->
 
-<div class="skill-boxes">
-
-    <div class="skill-card">
-
-        <i class="fa-brands fa-html5"></i>
-
-        <h3>HTML5</h3>
-
-        <p>
-            Strong knowledge of semantic HTML,
-            forms, tables and responsive page structure.
-        </p>
-
-    </div>
-
-    <div class="skill-card">
-
-        <i class="fa-brands fa-css3-alt"></i>
-
-        <h3>CSS3</h3>
-
-        <p>
-            Flexbox, Grid, Animations,
-            Transitions and Responsive Design.
-        </p>
-
-    </div>
-
-    <div class="skill-card">
-
-        <i class="fa-brands fa-js"></i>
-
-        <h3>JavaScript</h3>
-
-        <p>
-            DOM Manipulation,
-            Events, Validation and Interactive UI.
-        </p>
-
-    </div>
-
-</div>
-<!--======================
-        SERVICES
-=======================-->
+<!-- SERVICES SECTION -->
 
 <section class="services" id="services">
 
@@ -395,7 +479,9 @@
 
         </div>
 
+
         <div class="services-container">
+
 
             <div class="service-card">
 
@@ -404,10 +490,12 @@
                 <h3>Web Development</h3>
 
                 <p>
-                    Responsive and modern websites using HTML, CSS and JavaScript.
+                    Responsive and modern websites
+                    using HTML, CSS and JavaScript.
                 </p>
 
             </div>
+
 
             <div class="service-card">
 
@@ -416,10 +504,12 @@
                 <h3>Frontend Design</h3>
 
                 <p>
-                    Clean UI with responsive layouts and smooth animations.
+                    Clean UI with responsive layouts
+                    and smooth animations.
                 </p>
 
             </div>
+
 
             <div class="service-card">
 
@@ -428,10 +518,54 @@
                 <h3>Responsive Design</h3>
 
                 <p>
-                    Websites optimized for desktop, tablet and mobile devices.
+                    Websites optimized for desktop,
+                    tablet and mobile devices.
                 </p>
 
             </div>
+
+
+            <div class="service-card">
+
+                <i class="fa-solid fa-palette"></i>
+
+                <h3>UI Design</h3>
+
+                <p>
+                    Attractive user interfaces
+                    with modern layouts and colors.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <i class="fa-solid fa-bug"></i>
+
+                <h3>Website Fixing</h3>
+
+                <p>
+                    Fixing frontend layout issues,
+                    styling problems and responsiveness.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <i class="fa-solid fa-rocket"></i>
+
+                <h3>Landing Pages</h3>
+
+                <p>
+                    Professional landing pages
+                    for businesses and personal brands.
+                </p>
+
+            </div>
+
 
         </div>
 
@@ -439,9 +573,9 @@
 
 </section>
 
-<!--======================
-        PROJECTS
-=======================-->
+
+
+<!-- PROJECTS SECTION -->
 
 <section class="projects" id="projects">
 
@@ -449,18 +583,42 @@
 
         <div class="section-title">
 
-            <h5>PORTFOLIO</h5>
+            <h5>MY PORTFOLIO</h5>
 
             <h2>Latest Projects</h2>
 
         </div>
 
+
+        <!-- PROJECT FILTER -->
+
+        <div class="project-filters">
+
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="website">
+                Websites
+            </button>
+
+            <button class="filter-btn" data-filter="design">
+                Design
+            </button>
+
+        </div>
+
+
         <div class="project-container">
 
-            <div class="project-card">
 
-                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800" alt="Portfolio">
+            <!-- PROJECT 1 -->
 
+            <div class="project-card" data-category="website">
+
+                <img
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800"
+                alt="Portfolio Website">
 
                 <div class="project-info">
 
@@ -468,18 +626,37 @@
 
                     <p>HTML CSS JavaScript</p>
 
-                    <a href="https://muneebahmadportfolio.netlify.app/" target="_blank">
+                    <button
+                    class="preview-btn"
+                    data-title="Portfolio Website"
+                    data-description="A modern responsive personal portfolio website built using HTML, CSS and JavaScript.">
+
+                        Preview
+                        <i class="fa-solid fa-eye"></i>
+
+                    </button>
+
+                    <a href="https://muneebahmadportfolio.netlify.app/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
                         <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
                     </a>
 
                 </div>
 
             </div>
 
-            <div class="project-card">
 
-               <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800" alt="Dashboard">
 
+            <!-- PROJECT 2 -->
+
+            <div class="project-card" data-category="design">
+
+                <img
+                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800"
+                alt="Dashboard UI">
 
                 <div class="project-info">
 
@@ -487,18 +664,35 @@
 
                     <p>Responsive Admin Panel</p>
 
-                    <a href="#" onclick="comingSoon(event)">
+                    <button
+                    class="preview-btn"
+                    data-title="Dashboard UI"
+                    data-description="A modern dashboard interface concept with responsive layout and clean user interface.">
+
+                        Preview
+                        <i class="fa-solid fa-eye"></i>
+
+                    </button>
+
+                    <a href="#" class="coming-soon">
+
                         <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
                     </a>
 
                 </div>
 
             </div>
 
-            <div class="project-card">
 
-             <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800" alt="Landing Page">
 
+            <!-- PROJECT 3 -->
+
+            <div class="project-card" data-category="website">
+
+                <img
+                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800"
+                alt="Landing Page">
 
                 <div class="project-info">
 
@@ -506,13 +700,28 @@
 
                     <p>Modern Responsive Design</p>
 
-                    <a href="https://learnhub9.netlify.app/">
+                    <button
+                    class="preview-btn"
+                    data-title="Landing Page"
+                    data-description="A modern responsive landing page design.">
+
+                        Preview
+                        <i class="fa-solid fa-eye"></i>
+
+                    </button>
+
+                    <a href="https://learnhub9.netlify.app/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
                         <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
                     </a>
 
                 </div>
 
             </div>
+
 
         </div>
 
@@ -520,9 +729,49 @@
 
 </section>
 
-<!--======================
-        CONTACT
-=======================-->
+
+
+<!-- PROJECT MODAL -->
+<!-- PROJECT MODAL -->
+
+<div class="project-modal" id="projectModal">
+
+    <div class="modal-content">
+
+        <button class="modal-close">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <h2 id="modalTitle">Project Title</h2>
+
+        <p id="modalDescription"></p>
+
+        <h3>Technologies Used</h3>
+
+        <div id="modalTechnologies"></div>
+
+        <h3>Project Features</h3>
+
+        <ul id="modalFeatures"></ul>
+
+        <a href="#" id="modalLink"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn">
+
+            Visit Live Project
+
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+        </a>
+
+    </div>
+
+</div>
+
+
+
+<!-- CONTACT SECTION -->
 
 <section class="contact" id="contact">
 
@@ -530,13 +779,15 @@
 
         <div class="section-title">
 
-            <h5>CONTACT</h5>
+            <h5>CONTACT ME</h5>
 
             <h2>Let's Work Together</h2>
 
         </div>
 
+
         <div class="contact-container">
+
 
             <div class="contact-info">
 
@@ -547,6 +798,7 @@
                     collaborations or any project idea.
                 </p>
 
+
                 <div class="contact-box">
 
                     <i class="fa-solid fa-envelope"></i>
@@ -554,6 +806,7 @@
                     <span>mianmuneb000@gmail.com</span>
 
                 </div>
+
 
                 <div class="contact-box">
 
@@ -563,43 +816,98 @@
 
                 </div>
 
+
                 <div class="contact-box">
 
                     <i class="fa-solid fa-location-dot"></i>
 
-                    <span>Lahore</span>
+                    <span>Lahore, Pakistan</span>
 
                 </div>
 
+
+                <a
+                href="https://wa.me/923218511829"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn whatsapp-btn">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+                    Chat on WhatsApp
+
+                </a>
+
+
             </div>
 
-            <form>
 
-                <input type="text" placeholder="Your Name">
 
-                <input type="email" placeholder="Your Email">
+            <!-- CONTACT FORM -->
 
-                <input type="text" placeholder="Subject">
+            <form id="contactForm">
 
-                <textarea rows="7" placeholder="Your Message"></textarea>
+                <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+                required>
 
-                <button class="btn">
+
+                <input
+                type="email"
+                id="email"
+                placeholder="Your Email"
+                required>
+
+
+                <input
+                type="text"
+                id="subject"
+                placeholder="Subject"
+                required>
+
+
+                <textarea
+                id="message"
+                rows="7"
+                placeholder="Your Message"
+                required></textarea>
+
+
+                <button type="submit" class="btn">
+
                     Send Message
+                    <i class="fa-solid fa-paper-plane"></i>
+
                 </button>
 
             </form>
+
 
         </div>
 
     </div>
 
 </section>
+
+
+
+<!-- TOAST -->
+
+<div id="toast"></div>
+
+
+
+<!-- SCROLL TO TOP -->
+
 <button id="topBtn">
     <i class="fa-solid fa-arrow-up"></i>
 </button>
-<!--======================
-        FOOTER
-=======================-->
+
+
+
+
+<!-- FOOTER -->
 
 <footer>
 
@@ -608,20 +916,28 @@
         <h2>Muneeb<span>.</span></h2>
 
         <p>
-
-            © 2026 All Rights Reserved | Designed by Muneeb Ahmad
-
+            © 2026 All Rights Reserved |
+            Designed by Muneeb Ahmad
         </p>
+
 
         <div class="footer-social">
 
-                 <a href="https://github.com/muneeb881" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://github.com/muneeb881" target="_blank">
+                <i class="fab fa-github"></i>
+            </a>
 
-                    <a href="https://www.linkedin.com/in/muneeb-ahmad-3404703b7?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.linkedin.com/in/muneeb-ahmad-3404703b7" target="_blank">
+                <i class="fab fa-linkedin"></i>
+            </a>
 
-                    <a href="https://www.facebook.com/mianmuneeb283" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.facebook.com/mianmuneeb283" target="_blank">
+                <i class="fab fa-facebook"></i>
+            </a>
 
-                    <a href="https://www.instagram.com/mianmuneeb283?igsh=eW9veDczMmF6NXJm" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.instagram.com/mianmuneeb283" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
 
         </div>
 
@@ -629,7 +945,12 @@
 
 </footer>
 
+
+
+<!-- JAVASCRIPT -->
+
 <script src="script.js"></script>
 
 </body>
+
 </html>

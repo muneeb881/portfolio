@@ -20,10 +20,8 @@ if (menuBtn && navLinks) {
         const icon = menuBtn.querySelector("i");
 
         if (icon) {
-
             icon.classList.toggle("fa-bars");
             icon.classList.toggle("fa-xmark");
-
         }
 
     });
@@ -44,10 +42,8 @@ document.querySelectorAll(".nav-links a").forEach(link => {
         const icon = menuBtn?.querySelector("i");
 
         if (icon) {
-
             icon.classList.add("fa-bars");
             icon.classList.remove("fa-xmark");
-
         }
 
     });
@@ -62,9 +58,7 @@ document.querySelectorAll(".nav-links a").forEach(link => {
 window.addEventListener("scroll", () => {
 
     if (header) {
-
         header.classList.toggle("sticky", window.scrollY > 50);
-
     }
 
 });
@@ -86,9 +80,7 @@ function activeNavigation() {
         const sectionTop = section.offsetTop - 150;
 
         if (window.scrollY >= sectionTop) {
-
             current = section.getAttribute("id");
-
         }
 
     });
@@ -98,9 +90,7 @@ function activeNavigation() {
         link.classList.remove("active");
 
         if (link.getAttribute("href") === "#" + current) {
-
             link.classList.add("active");
-
         }
 
     });
@@ -115,12 +105,10 @@ window.addEventListener("scroll", activeNavigation);
 // =====================================
 
 const words = [
-
     "Frontend Developer",
     "Web Designer",
     "JavaScript Developer",
     "Responsive Designer"
-
 ];
 
 let wordIndex = 0;
@@ -138,13 +126,11 @@ function typeEffect() {
     if (!deleting) {
 
         typing.textContent = currentWord.substring(0, charIndex + 1);
-
         charIndex++;
 
     } else {
 
         typing.textContent = currentWord.substring(0, charIndex - 1);
-
         charIndex--;
 
     }
@@ -154,7 +140,6 @@ function typeEffect() {
     if (!deleting && charIndex === currentWord.length) {
 
         deleting = true;
-
         speed = 1200;
 
     }
@@ -162,15 +147,7 @@ function typeEffect() {
     else if (deleting && charIndex === 0) {
 
         deleting = false;
-
-        wordIndex++;
-
-        if (wordIndex >= words.length) {
-
-            wordIndex = 0;
-
-        }
-
+        wordIndex = (wordIndex + 1) % words.length;
         speed = 400;
 
     }
@@ -187,9 +164,7 @@ typeEffect();
 // =====================================
 
 const revealElements = document.querySelectorAll(
-
     ".about, .education, .skills, .services, .projects, .contact, .service-card, .project-card, .skill-card, .about-img, .about-content, .stat-card"
-
 );
 
 function revealOnScroll() {
@@ -199,9 +174,7 @@ function revealOnScroll() {
         const position = element.getBoundingClientRect().top;
 
         if (position < window.innerHeight - 100) {
-
             element.classList.add("show");
-
         }
 
     });
@@ -209,7 +182,6 @@ function revealOnScroll() {
 }
 
 window.addEventListener("scroll", revealOnScroll);
-
 window.addEventListener("load", revealOnScroll);
 
 
@@ -226,9 +198,7 @@ function animateSkills() {
         const position = bar.getBoundingClientRect().top;
 
         if (position < window.innerHeight - 50) {
-
             bar.classList.add("animate");
-
         }
 
     });
@@ -236,7 +206,6 @@ function animateSkills() {
 }
 
 window.addEventListener("scroll", animateSkills);
-
 window.addEventListener("load", animateSkills);
 
 
@@ -245,7 +214,6 @@ window.addEventListener("load", animateSkills);
 // =====================================
 
 const filterButtons = document.querySelectorAll(".filter-btn");
-
 const projectCards = document.querySelectorAll(".project-card");
 
 filterButtons.forEach(button => {
@@ -253,9 +221,7 @@ filterButtons.forEach(button => {
     button.addEventListener("click", () => {
 
         filterButtons.forEach(btn => {
-
             btn.classList.remove("active");
-
         });
 
         button.classList.add("active");
@@ -267,13 +233,9 @@ filterButtons.forEach(button => {
             const category = card.getAttribute("data-category");
 
             if (filterValue === "all" || category === filterValue) {
-
                 card.classList.remove("hide");
-
             } else {
-
                 card.classList.add("hide");
-
             }
 
         });
@@ -281,6 +243,7 @@ filterButtons.forEach(button => {
     });
 
 });
+
 
 // =====================================
 // PROJECT PREVIEW DETAILS
@@ -290,9 +253,14 @@ const projectDetails = {
 
     "Portfolio Website": {
 
-        description: "A modern personal portfolio website developed to showcase my skills, education, services and projects. It includes smooth animations and responsive layouts.",
+        description:
+        "A modern personal portfolio website developed to showcase my skills, education, services and projects. It includes smooth animations and responsive layouts.",
 
-        technologies: ["HTML5", "CSS3", "JavaScript"],
+        technologies: [
+            "HTML5",
+            "CSS3",
+            "JavaScript"
+        ],
 
         features: [
             "Modern UI Design",
@@ -307,29 +275,45 @@ const projectDetails = {
 
     },
 
+
     "Dashboard UI": {
 
-        description: "A modern dashboard UI concept with a clean and organized interface. Designed to present information in a professional and user-friendly way.",
+        description:
+        "A modern and responsive admin dashboard with a professional interface, organized sections and interactive features.",
 
-        technologies: ["HTML5", "CSS3", "JavaScript"],
+        technologies: [
+            "HTML5",
+            "CSS3",
+            "JavaScript"
+        ],
 
         features: [
             "Modern Dashboard Layout",
+            "Responsive Admin Panel",
             "Clean User Interface",
-            "Responsive Design Concept",
-            "Organized Sections",
-            "Modern Styling"
+            "Interactive Dashboard",
+            "Professional Design"
         ],
 
-        link: ""
+        username: "admin",
+
+        password: "12345",
+
+        link: "https://dashboard0012.netlify.app/"
 
     },
 
+
     "Landing Page": {
 
-        description: "A professional landing page with attractive visuals, modern layouts and responsive design for a smooth user experience.",
+        description:
+        "A professional landing page with attractive visuals, modern layouts and responsive design for a smooth user experience.",
 
-        technologies: ["HTML5", "CSS3", "JavaScript"],
+        technologies: [
+            "HTML5",
+            "CSS3",
+            "JavaScript"
+        ],
 
         features: [
             "Modern Landing Page",
@@ -347,7 +331,7 @@ const projectDetails = {
 
 
 // =====================================
-// PROJECT PREVIEW MODAL
+// PROJECT MODAL ELEMENTS
 // =====================================
 
 const previewButtons = document.querySelectorAll(".preview-btn");
@@ -366,6 +350,16 @@ const modalFeatures = document.getElementById("modalFeatures");
 
 const modalLink = document.getElementById("modalLink");
 
+const modalUsername = document.getElementById("modalUsername");
+
+const modalPassword = document.getElementById("modalPassword");
+
+const modalCredentials = document.getElementById("modalCredentials");
+
+
+// =====================================
+// PROJECT PREVIEW MODAL
+// =====================================
 
 previewButtons.forEach(button => {
 
@@ -377,7 +371,13 @@ previewButtons.forEach(button => {
 
         if (!project || !modal) return;
 
+
+        // PROJECT TITLE
+
         modalTitle.textContent = title;
+
+
+        // PROJECT DESCRIPTION
 
         modalDescription.textContent = project.description;
 
@@ -397,7 +397,7 @@ previewButtons.forEach(button => {
         });
 
 
-        // FEATURES
+        // PROJECT FEATURES
 
         modalFeatures.innerHTML = "";
 
@@ -412,15 +412,40 @@ previewButtons.forEach(button => {
         });
 
 
-        // LIVE PROJECT
+        // LOGIN CREDENTIALS
+
+        if (
+            project.username &&
+            project.password &&
+            modalCredentials &&
+            modalUsername &&
+            modalPassword
+        ) {
+
+            modalUsername.textContent = project.username;
+
+            modalPassword.textContent = project.password;
+
+            modalCredentials.style.display = "block";
+
+        } else if (modalCredentials) {
+
+            modalCredentials.style.display = "none";
+
+        }
+
+
+        // LIVE PROJECT BUTTON
 
         if (project.link) {
 
             modalLink.href = project.link;
 
-            modalLink.style.display = "inline-block";
+            modalLink.style.display = "inline-flex";
 
         } else {
+
+            modalLink.removeAttribute("href");
 
             modalLink.style.display = "none";
 
@@ -439,7 +464,7 @@ previewButtons.forEach(button => {
 
 
 // =====================================
-// CLOSE MODAL
+// CLOSE PROJECT MODAL
 // =====================================
 
 function closeProjectModal() {
@@ -452,35 +477,28 @@ function closeProjectModal() {
 
 }
 
-
 if (modalClose) {
 
     modalClose.addEventListener("click", closeProjectModal);
 
 }
 
-
 if (modal) {
 
     modal.addEventListener("click", event => {
 
         if (event.target === modal) {
-
             closeProjectModal();
-
         }
 
     });
 
 }
 
-
 document.addEventListener("keydown", event => {
 
     if (event.key === "Escape") {
-
         closeProjectModal();
-
     }
 
 });
@@ -495,9 +513,7 @@ const themeToggle = document.getElementById("themeToggle");
 const savedTheme = localStorage.getItem("portfolioTheme");
 
 if (savedTheme === "light") {
-
     document.body.classList.add("light-theme");
-
 }
 
 function updateThemeIcon() {
@@ -509,13 +525,9 @@ function updateThemeIcon() {
     if (!icon) return;
 
     if (document.body.classList.contains("light-theme")) {
-
         icon.className = "fa-solid fa-moon";
-
     } else {
-
         icon.className = "fa-solid fa-sun";
-
     }
 
 }
@@ -528,7 +540,8 @@ if (themeToggle) {
 
         document.body.classList.toggle("light-theme");
 
-        const currentTheme = document.body.classList.contains("light-theme")
+        const currentTheme =
+            document.body.classList.contains("light-theme")
             ? "light"
             : "dark";
 
@@ -549,7 +562,7 @@ const contactForm = document.querySelector(".contact form");
 
 if (contactForm) {
 
-    contactForm.addEventListener("submit", function (event) {
+    contactForm.addEventListener("submit", function(event) {
 
         event.preventDefault();
 
@@ -561,10 +574,12 @@ if (contactForm) {
 
         const message = contactForm.querySelector("textarea");
 
-        if (!name.value.trim() ||
+        if (
+            !name.value.trim() ||
             !email.value.trim() ||
             !subject.value.trim() ||
-            !message.value.trim()) {
+            !message.value.trim()
+        ) {
 
             showToast("Please fill all fields!");
 
@@ -585,15 +600,14 @@ if (contactForm) {
         const mailSubject = encodeURIComponent(subject.value);
 
         const mailBody = encodeURIComponent(
-
             "Name: " + name.value +
             "\nEmail: " + email.value +
             "\n\nMessage:\n" + message.value
-
         );
 
-        const mailLink = "mailto:mianmuneb000@gmail.com?subject="
-            + mailSubject + "&body=" + mailBody;
+        const mailLink =
+            "mailto:mianmuneb000@gmail.com?subject=" +
+            mailSubject + "&body=" + mailBody;
 
         showToast("Opening your email application...");
 
@@ -649,15 +663,8 @@ window.addEventListener("scroll", () => {
 
     if (!topBtn) return;
 
-    if (window.scrollY > 300) {
-
-        topBtn.style.display = "flex";
-
-    } else {
-
-        topBtn.style.display = "none";
-
-    }
+    topBtn.style.display =
+        window.scrollY > 300 ? "flex" : "none";
 
 });
 
@@ -666,11 +673,8 @@ if (topBtn) {
     topBtn.addEventListener("click", () => {
 
         window.scrollTo({
-
             top: 0,
-
             behavior: "smooth"
-
         });
 
     });
@@ -694,8 +698,8 @@ window.addEventListener("scroll", () => {
 
     const progress =
         totalHeight > 0
-            ? (window.scrollY / totalHeight) * 100
-            : 0;
+        ? (window.scrollY / totalHeight) * 100
+        : 0;
 
     scrollProgress.style.width = progress + "%";
 
@@ -708,7 +712,7 @@ window.addEventListener("scroll", () => {
 
 document.querySelectorAll(".btn").forEach(button => {
 
-    button.addEventListener("click", function (event) {
+    button.addEventListener("click", function(event) {
 
         const circle = document.createElement("span");
 
@@ -727,9 +731,7 @@ document.querySelectorAll(".btn").forEach(button => {
         this.appendChild(circle);
 
         setTimeout(() => {
-
             circle.remove();
-
         }, 600);
 
     });
@@ -766,59 +768,59 @@ if (heroImage) {
 
 const counters = document.querySelectorAll(".counter");
 
-const counterObserver = new IntersectionObserver(entries => {
+if ("IntersectionObserver" in window) {
 
-    entries.forEach(entry => {
+    const counterObserver = new IntersectionObserver(entries => {
 
-        if (entry.isIntersecting) {
+        entries.forEach(entry => {
 
-            const counter = entry.target;
+            if (entry.isIntersecting) {
 
-            const target = Number(counter.getAttribute("data-target"));
+                const counter = entry.target;
 
-            if (!Number.isFinite(target)) return;
+                const target = Number(counter.getAttribute("data-target"));
 
-            let count = 0;
+                if (!Number.isFinite(target)) return;
 
-            const increment = Math.max(1, Math.ceil(target / 100));
+                let count = 0;
 
-            const updateCounter = () => {
+                const increment = Math.max(1, Math.ceil(target / 100));
 
-                count += increment;
+                const updateCounter = () => {
 
-                if (count >= target) {
+                    count += increment;
 
-                    counter.textContent = target;
+                    if (count >= target) {
 
-                } else {
+                        counter.textContent = target;
 
-                    counter.textContent = count;
+                    } else {
 
-                    requestAnimationFrame(updateCounter);
+                        counter.textContent = count;
 
-                }
+                        requestAnimationFrame(updateCounter);
 
-            };
+                    }
 
-            updateCounter();
+                };
 
-            counterObserver.unobserve(counter);
+                updateCounter();
 
-        }
+                counterObserver.unobserve(counter);
 
+            }
+
+        });
+
+    }, {
+        threshold: 0.5
     });
 
-}, {
+    counters.forEach(counter => {
+        counterObserver.observe(counter);
+    });
 
-    threshold: 0.5
-
-});
-
-counters.forEach(counter => {
-
-    counterObserver.observe(counter);
-
-});
+}
 
 
 // =====================================
@@ -866,8 +868,9 @@ window.addEventListener("load", () => {
 // CONSOLE MESSAGE
 // =====================================
 
-console.log("%c Welcome to Muneeb Ahmad Portfolio! ", 
-    "background:#38bdf8;color:white;font-size:18px;padding:10px;");
+console.log(
+    "%c Welcome to Muneeb Ahmad Portfolio! ",
+    "background:#38bdf8;color:white;font-size:18px;padding:10px;"
+);
 
 console.log("Portfolio successfully loaded!");
-
